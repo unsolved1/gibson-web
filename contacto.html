@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gibson | Contacto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Gibson</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir navegación"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="iconico.html">Icónico</a></li>
+            <li class="nav-item"><a class="nav-link" href="leyendas.html">Leyendas</a></li>
+            <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero" style="--hero-img: url('assets/img/p1_7_X2.jpg');">
+      <div class="hero-inner">
+        <div class="container">
+          <div class="eyebrow">Contacto</div>
+          <h1>Conectá con el universo Gibson</h1>
+          <p>Estamos para ayudarte a encontrar el instrumento perfecto y responder cualquier consulta.</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section-pad band-dark">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-lg-7">
+              <div class="contact-panel">
+                <div class="section-kicker">Formulario</div>
+                <h2 class="section-title">Contactanos</h2>
+                <p class="section-copy">Completá el formulario y nuestro equipo se pondrá en contacto a la brevedad.</p>
+                <form class="row g-3 mt-2">
+                  <div class="col-md-6">
+                    <label class="form-label" for="nombre">Nombre</label>
+                    <input class="form-control" type="text" id="nombre" name="nombre">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="apellido">Apellido</label>
+                    <input class="form-control" type="text" id="apellido" name="apellido">
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="correo">Correo electrónico</label>
+                    <input class="form-control" type="email" id="correo" name="correo">
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="mensaje">Mensaje</label>
+                    <textarea class="form-control" id="mensaje" name="mensaje" rows="5"></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-gold" type="submit">Enviar</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="contact-panel h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="section-kicker">Newsletter</div>
+                  <h2 class="section-title">Recibí novedades exclusivas</h2>
+                  <p class="section-copy">Enterate antes que nadie sobre nuevos lanzamientos, modelos destacados y eventos especiales.</p>
+                </div>
+                <form class="mt-4">
+                  <label class="form-label" for="newsletter">Correo electrónico</label>
+                  <input class="form-control mb-3" type="email" id="newsletter" name="newsletter">
+                  <button class="btn btn-outline-gold" type="submit">Suscribirme</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad band-wine">
+        <div class="container">
+          <div class="row justify-content-center text-center">
+            <div class="col-lg-9">
+              <h2 class="section-title">No es solo una guitarra.</h2>
+              <p class="section-copy mb-0">Es una historia, una identidad y un legado que continúa sonando generación tras generación.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="container d-md-flex justify-content-between align-items-center"><div class="footer-mark">Gibson</div><p class="mb-0">Una historia, una identidad y un legado.</p></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,375 @@
+:root {
+  --ink: #0a0908;
+  --charcoal: #141210;
+  --smoke: #24201c;
+  --cream: #f4efe5;
+  --muted: #bdb2a3;
+  --gold: #c69a4b;
+  --wine: #5a111d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  color: var(--cream);
+  background: var(--ink);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-nav {
+  background: rgba(10, 9, 8, 0.92);
+  border-bottom: 1px solid rgba(198, 154, 75, 0.22);
+  backdrop-filter: blur(14px);
+}
+
+.navbar-brand {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 2rem;
+  letter-spacing: 0;
+}
+
+.navbar-brand img {
+  width: 112px;
+  height: auto;
+}
+
+.nav-link {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+  text-transform: uppercase;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--gold);
+}
+
+.navbar-toggler {
+  border-color: rgba(244, 239, 229, 0.4);
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.hero {
+  min-height: 88vh;
+  display: flex;
+  align-items: end;
+  position: relative;
+  isolation: isolate;
+  background: var(--charcoal);
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image: var(--hero-img);
+  background-size: cover;
+  background-position: center;
+  filter: saturate(0.85);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(10, 9, 8, 0.95) 0%, rgba(10, 9, 8, 0.68) 42%, rgba(10, 9, 8, 0.2) 100%),
+    linear-gradient(0deg, rgba(10, 9, 8, 1) 0%, rgba(10, 9, 8, 0.12) 46%);
+}
+
+.hero-inner {
+  width: 100%;
+  padding: 11rem 0 5.5rem;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.18rem;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+h1,
+h2,
+h3,
+.display-title {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  letter-spacing: 0;
+  line-height: 0.92;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(4rem, 12vw, 9.5rem);
+  max-width: 850px;
+  margin-bottom: 1.25rem;
+}
+
+.hero p {
+  max-width: 630px;
+  color: #ddd4c8;
+  font-size: clamp(1rem, 1.8vw, 1.25rem);
+  line-height: 1.75;
+}
+
+.btn-gold,
+.btn-outline-gold {
+  border-radius: 0;
+  padding: 0.9rem 1.4rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+}
+
+.btn-gold {
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  color: #16110c;
+}
+
+.btn-gold:hover {
+  background: #e0b866;
+  border-color: #e0b866;
+  color: #16110c;
+}
+
+.btn-outline-gold {
+  border: 1px solid rgba(198, 154, 75, 0.75);
+  color: var(--cream);
+}
+
+.btn-outline-gold:hover {
+  background: var(--gold);
+  color: #16110c;
+}
+
+.section-pad {
+  padding: clamp(4rem, 8vw, 7rem) 0;
+}
+
+.section-kicker {
+  color: var(--gold);
+  font-weight: 800;
+  font-size: 0.74rem;
+  letter-spacing: 0.16rem;
+  text-transform: uppercase;
+  margin-bottom: 0.9rem;
+}
+
+.section-title {
+  font-size: clamp(2.8rem, 7vw, 5.6rem);
+  margin-bottom: 1rem;
+}
+
+.section-copy {
+  color: var(--muted);
+  font-size: 1.03rem;
+  line-height: 1.8;
+}
+
+.band-dark {
+  background: var(--ink);
+}
+
+.band-smoke {
+  background: var(--charcoal);
+}
+
+.band-wine {
+  background: linear-gradient(135deg, var(--wine), #18080b 68%);
+}
+
+.feature-image {
+  min-height: 420px;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-frame {
+  border: 1px solid rgba(198, 154, 75, 0.28);
+  background: #080706;
+  overflow: hidden;
+}
+
+.model-card,
+.legend-card,
+.product-card {
+  height: 100%;
+  background: #11100e;
+  border: 1px solid rgba(198, 154, 75, 0.2);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.model-card img,
+.legend-card img,
+.product-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  background: #050505;
+}
+
+.card-body-custom {
+  padding: 1.5rem;
+}
+
+.model-card h3,
+.legend-card h3,
+.product-card h3 {
+  font-size: 2.4rem;
+  margin-bottom: 0.7rem;
+}
+
+.model-card p,
+.legend-card p,
+.product-card p {
+  color: var(--muted);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.product-card .tag {
+  color: var(--gold);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.14rem;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+
+.quote-banner {
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.quote-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image: var(--banner-img);
+  background-size: cover;
+  background-position: center;
+}
+
+.quote-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(10, 9, 8, 0.92), rgba(10, 9, 8, 0.42));
+}
+
+.quote-banner h2 {
+  font-size: clamp(3.5rem, 9vw, 8rem);
+}
+
+.contact-panel {
+  background: #11100e;
+  border: 1px solid rgba(198, 154, 75, 0.22);
+  border-radius: 6px;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.form-control {
+  border-radius: 0;
+  border: 1px solid rgba(244, 239, 229, 0.18);
+  background: #080706;
+  color: var(--cream);
+  padding: 0.9rem 1rem;
+}
+
+.form-control:focus {
+  background: #080706;
+  color: var(--cream);
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.2rem rgba(198, 154, 75, 0.18);
+}
+
+.form-label {
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.05rem;
+  text-transform: uppercase;
+}
+
+.site-footer {
+  border-top: 1px solid rgba(198, 154, 75, 0.22);
+  background: #070605;
+  color: var(--muted);
+  padding: 2.5rem 0;
+}
+
+.footer-mark {
+  color: var(--cream);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 2rem;
+}
+
+@media (max-width: 991.98px) {
+  .hero {
+    min-height: 78vh;
+  }
+
+  .hero::after {
+    background:
+      linear-gradient(90deg, rgba(10, 9, 8, 0.92), rgba(10, 9, 8, 0.58)),
+      linear-gradient(0deg, rgba(10, 9, 8, 1) 0%, rgba(10, 9, 8, 0.14) 55%);
+  }
+
+  .feature-image {
+    min-height: 320px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-inner {
+    padding: 9rem 0 4rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.5rem, 20vw, 5.4rem);
+  }
+
+  .model-card img,
+  .legend-card img,
+  .product-card img {
+    height: 260px;
+  }
+
+  .btn-gold,
+  .btn-outline-gold {
+    width: 100%;
+    text-align: center;
+  }
+}
